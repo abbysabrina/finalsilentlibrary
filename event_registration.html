@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event Registration | Silent Library</title>
+<meta name="description" content="Register for a Silent Library event, story time, workshop, book club or author talk.">
+<link rel="stylesheet" href="css/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="alternate icon" href="images/favicon.ico">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sl-navbar sticky-top" aria-label="Primary">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><svg class="sl-logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <path d="M50 34 C 38 27 24 25 14 27 L 14 68 C 24 66 38 68 50 75" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M50 34 C 62 27 76 25 86 27 L 86 68 C 76 66 62 68 50 75" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="50" y1="34" x2="50" y2="75" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="50" cy="17" r="6.5" fill="#96334b"/>
+          </svg>
+          Silent Library<span class="sl-dot">.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="books.html">Books</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="events.html">Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="sitemap.html">Sitemap</a></li>
+        <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+          <form class="d-flex" role="search" action="books.html" method="get">
+            <input class="btn-search form-control" type="search" name="q" placeholder="Search books..." aria-label="Search books">
+            <button type="submit" class="visually-hidden">Search</button>
+          </form>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<nav aria-label="breadcrumb" class="container pt-4">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="events.html">Events</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Event Registration</li>
+  </ol>
+</nav>
+
+<main id="main-content">
+
+<header class="sl-section pb-0">
+  <div class="container">
+    <p class="sl-section-label mb-2">Save Your Spot</p>
+    <h1>Event Registration Form</h1>
+    <p class="fs-5 sl-max-40">Let us know which event you would like to join, and how many people are coming along.</p>
+  </div>
+</header>
+
+<section class="sl-section">
+  <div class="container">
+    <div class="row g-3 g-lg-5">
+
+      <div class="col-lg-7">
+        <p class="sl-section-label mb-3">Registration Details</p>
+        <form action="#" method="post" data-sl-form="eventConfirmation" novalidate>
+          <div class="mb-3">
+            <label for="eventName" class="form-label">Event</label>
+            <input type="text" class="form-control" id="eventName" name="event" placeholder="Which event are you registering for?" data-sl-prefill-param="event" required>
+          </div>
+          <div class="mb-3">
+            <label for="eventDate" class="form-label">Event date and time</label>
+            <input type="text" class="form-control" id="eventDate" name="eventDate" placeholder="As shown on the Events page" data-sl-prefill-param="date" required>
+          </div>
+          <div class="mb-3">
+            <label for="eventFullName" class="form-label">Full name</label>
+            <input type="text" class="form-control" id="eventFullName" name="fullName" placeholder="Your full name" required>
+          </div>
+          <div class="mb-3">
+            <label for="eventEmail" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="eventEmail" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="eventAttendees" class="form-label">Number of attendees</label>
+            <input type="number" class="form-control" id="eventAttendees" name="attendees" min="1" max="10" value="1" required>
+          </div>
+          <div class="mb-3">
+            <label for="eventNotes" class="form-label">Notes (optional)</label>
+            <textarea class="form-control" id="eventNotes" name="notes" rows="4" placeholder="Dietary needs, accessibility needs, or anything else we should know"></textarea>
+          </div>
+          <button type="submit" class="btn btn-sl-primary">Submit registration</button>
+        </form>
+
+        <div id="eventConfirmation" class="sl-card sl-card-body d-none" tabindex="-1">
+          <h2 class="h5 mb-2">Registration received</h2>
+          <p class="mb-0">Thank you for registering. We will send a confirmation to your email closer to the event date, see you there.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <p class="sl-section-label mb-3">Good To Know</p>
+        <div class="sl-card sl-card-body mb-4">
+          <h2 class="h6 text-uppercase text-muted mb-2">Before you register</h2>
+          <p class="mb-3">Spaces are limited for most events, so registering early is recommended. Full event details, dates and times are listed on the <a href="events.html">Events page</a>.</p>
+          <hr class="sl-quiet-divider my-2">
+          <h2 class="h6 text-uppercase text-muted mb-2 mt-3">Need to cancel or change your booking?</h2>
+          <p class="mb-0">Reach us anytime through the <a href="contact.html">Contact page</a> and we will sort it out.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="sl-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-6 col-lg-3">
+        <div class="sl-footer-brand">
+          <svg class="sl-logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <path d="M50 34 C 38 27 24 25 14 27 L 14 68 C 24 66 38 68 50 75" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M50 34 C 62 27 76 25 86 27 L 86 68 C 76 66 62 68 50 75" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="50" y1="34" x2="50" y2="75" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="50" cy="17" r="6.5" fill="#96334b"/>
+          </svg>
+          <span>Silent Library<span class="sl-dot">.</span></span>
+        </div>
+        <p>A quiet space for every reader. Come browse, borrow, and stay a while.</p>
+      </div>
+      <div class="col-6 col-lg-3">
+        <p class="sl-footer-heading">Quick Links</p>
+        <a href="books.html">Books List</a>
+        <a href="events.html">Library Events And Promotions</a>
+        <a href="sitemap.html">Sitemap</a>
+      </div>
+      <div class="col-6 col-lg-3">
+        <p class="sl-footer-heading">Support</p>
+        <a href="contact.html">Contact Page</a>
+        <a href="privacy_policy.html">Privacy Policy</a>
+      </div>
+      <div class="col-6 col-lg-3">
+        <p class="sl-footer-heading">Visit Us</p>
+        <p class="mb-2">21 Prinsep Street<br>Singapore 188669<br><a href="tel:+6563384021">+65&nbsp;6338&nbsp;4021</a></p>
+        <p class="mb-0">Mon to Fri, 10am to 8pm<br>Sat and Sun, 10am to 6pm<br>Closed on public holidays</p>
+      </div>
+    </div>
+    <div class="sl-footer-bottom">Copyright 2026 Silent Library. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="js/vendor/bootstrap.bundle.min.js"></script>
+<script src="js/forms.js"></script>
+</body>
+</html>

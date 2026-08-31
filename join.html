@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Become A Member | Silent Library</title>
+<meta name="description" content="Join Silent Library as a member, browse and borrow books, and get first access to events.">
+<link rel="stylesheet" href="css/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="alternate icon" href="images/favicon.ico">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sl-navbar sticky-top" aria-label="Primary">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><svg class="sl-logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <path d="M50 34 C 38 27 24 25 14 27 L 14 68 C 24 66 38 68 50 75" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M50 34 C 62 27 76 25 86 27 L 86 68 C 76 66 62 68 50 75" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="50" y1="34" x2="50" y2="75" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="50" cy="17" r="6.5" fill="#96334b"/>
+          </svg>
+          Silent Library<span class="sl-dot">.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="books.html">Books</a></li>
+        <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="sitemap.html">Sitemap</a></li>
+        <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+          <form class="d-flex" role="search" action="books.html" method="get">
+            <input class="btn-search form-control" type="search" name="q" placeholder="Search books..." aria-label="Search books">
+            <button type="submit" class="visually-hidden">Search</button>
+          </form>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<nav aria-label="breadcrumb" class="container pt-4">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Become A Member</li>
+  </ol>
+</nav>
+
+<main id="main-content">
+
+<header class="sl-section pb-0">
+  <div class="container">
+    <p class="sl-section-label mb-2">New Here?</p>
+    <h1>Become A Member</h1>
+    <p class="fs-5 sl-max-40">Joining Silent Library is free. Fill in your details below and we will have your membership card ready at the front desk.</p>
+  </div>
+</header>
+
+<section class="sl-section">
+  <div class="container">
+    <div class="row g-3 g-lg-5">
+
+      <div class="col-lg-7">
+        <p class="sl-section-label mb-3">New Joiner Registration</p>
+        <form action="#" method="post" data-sl-form="joinConfirmation" novalidate>
+          <div class="mb-3">
+            <label for="joinFullName" class="form-label">Full name</label>
+            <input type="text" class="form-control" id="joinFullName" name="fullName" placeholder="Your full name" required>
+          </div>
+          <div class="mb-3">
+            <label for="joinEmail" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="joinEmail" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="joinPhone" class="form-label">Phone number</label>
+            <input type="tel" class="form-control" id="joinPhone" name="phone" placeholder="Your contact number" required>
+          </div>
+          <div class="mb-3">
+            <label for="joinAddress" class="form-label">Mailing address (optional)</label>
+            <input type="text" class="form-control" id="joinAddress" name="address" placeholder="For overdue reminders by post, if you would like them">
+          </div>
+          <div class="form-check mb-3">
+            <input class="form-check-input" type="checkbox" id="joinTerms" name="agreeTerms" required>
+            <label class="form-check-label" for="joinTerms">
+              I agree to Silent Library's <a href="privacy_policy.html">Privacy Policy</a> and membership guidelines.
+            </label>
+          </div>
+          <button type="submit" class="btn btn-sl-primary">Join Silent Library</button>
+        </form>
+
+        <div id="joinConfirmation" class="sl-card sl-card-body d-none" tabindex="-1">
+          <h2 class="h5 mb-2">Welcome to Silent Library</h2>
+          <p class="mb-0">Thank you for joining. Your membership is on its way, drop by the front desk with any identification to pick up your card and start borrowing.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <p class="sl-section-label mb-3">Member Benefits</p>
+        <div class="sl-card sl-card-body mb-4">
+          <h2 class="h6 text-uppercase text-muted mb-2">What you get</h2>
+          <p class="mb-3">Free borrowing across the full collection, the ability to reserve books online, and first access to seats at story times, workshops and author talks.</p>
+          <hr class="sl-quiet-divider my-2">
+          <h2 class="h6 text-uppercase text-muted mb-2 mt-3">Already a member?</h2>
+          <p class="mb-0">You can browse and reserve books straight away, no need to fill this in again. Head to the <a href="books.html">Books page</a> to get started.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="sl-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-6 col-lg-3">
+        <div class="sl-footer-brand">
+          <svg class="sl-logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <path d="M50 34 C 38 27 24 25 14 27 L 14 68 C 24 66 38 68 50 75" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M50 34 C 62 27 76 25 86 27 L 86 68 C 76 66 62 68 50 75" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="50" y1="34" x2="50" y2="75" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="50" cy="17" r="6.5" fill="#96334b"/>
+          </svg>
+          <span>Silent Library<span class="sl-dot">.</span></span>
+        </div>
+        <p>A quiet space for every reader. Come browse, borrow, and stay a while.</p>
+      </div>
+      <div class="col-6 col-lg-3">
+        <p class="sl-footer-heading">Quick Links</p>
+        <a href="books.html">Books List</a>
+        <a href="events.html">Library Events And Promotions</a>
+        <a href="sitemap.html">Sitemap</a>
+      </div>
+      <div class="col-6 col-lg-3">
+        <p class="sl-footer-heading">Support</p>
+        <a href="contact.html">Contact Page</a>
+        <a href="privacy_policy.html">Privacy Policy</a>
+      </div>
+      <div class="col-6 col-lg-3">
+        <p class="sl-footer-heading">Visit Us</p>
+        <p class="mb-2">21 Prinsep Street<br>Singapore 188669<br><a href="tel:+6563384021">+65&nbsp;6338&nbsp;4021</a></p>
+        <p class="mb-0">Mon to Fri, 10am to 8pm<br>Sat and Sun, 10am to 6pm<br>Closed on public holidays</p>
+      </div>
+    </div>
+    <div class="sl-footer-bottom">Copyright 2026 Silent Library. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="js/vendor/bootstrap.bundle.min.js"></script>
+<script src="js/forms.js"></script>
+</body>
+</html>
